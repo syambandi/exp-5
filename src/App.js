@@ -3,8 +3,7 @@
 function App() {
   return (
     <div className="App">
-      <h1>this is my page</h1>
-      
+      <h1>Welcome to DCC</h1>
     </div>
   );
 }

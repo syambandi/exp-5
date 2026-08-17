@@ -3,6 +3,6 @@ import App from './App';
 
 test('renders heading', () => {
   render(<App />);
-  const heading = screen.getByText(/this is my page/i);
+  const heading = screen.getByText(/welcome to dcc/i);
   expect(heading).toBeInTheDocument();
 });
